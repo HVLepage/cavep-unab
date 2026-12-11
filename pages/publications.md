@@ -33,6 +33,11 @@ Magnetic Iron Oxide Nanoparticles: Synthesis, Stabilization, Vectorization, Phys
 https://pubs.acs.org/chreay/article-abstract/108/6/2064/198011/Magnetic-Iron-Oxide-Nanoparticles-Synthesis?redirectedFrom=fulltext
 
 
+Magnetic nanoparticles based on iron oxides: synthesis, structural architectures and functional applications
+
+https://www.tandfonline.com/doi/full/10.1080/25787616.2026.2747505
+
+
 The avifauna of the río Fortaleza drainage basin, dptos. of Lima & Ancash (
 La avifauna de la cuenca del río Fortaleza, dptos. de Lima y Áncash)
 
